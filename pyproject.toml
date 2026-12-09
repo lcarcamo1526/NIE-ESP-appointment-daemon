@@ -1,0 +1,22 @@
+[project]
+name = "nie-esp-appointment-daemon"
+version = "0.1.0"
+description = "Notify when NIE appointment slots open at the Spanish consulate in Bogota"
+readme = "README.md"
+authors = [
+    { name = "Git Operations Service", email = "git-ops@example.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "camoufox>=0.4.11",
+    "nodriver>=0.45",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
